@@ -1,0 +1,134 @@
+:root {
+  --bg: #121620;
+  --panel: #1f2636;
+  --accent: #4f7cff;
+  --text: #f5f7ff;
+  --muted: #9aa4c0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top, #2a3250 0%, #121620 65%);
+  color: var(--text);
+}
+
+.calculator {
+  width: min(420px, calc(100vw - 32px));
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(20, 28, 44, 0.95);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.display {
+  min-height: 88px;
+  margin-bottom: 20px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #141b2f;
+  font-size: 2rem;
+  text-align: right;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.interest-panel {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.interest-panel h2 {
+  margin: 0 0 18px;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.interest-grid label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.interest-grid input {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 12px 14px;
+  background: #121620;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.interest-actions {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.interest-result {
+  grid-column: 1 / -1;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #141b2f;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.btn {
+  border: none;
+  border-radius: 18px;
+  padding: 22px 0;
+  font-size: 1.2rem;
+  color: var(--text);
+  background: #212a41;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  background: #2d3756;
+}
+
+.btn.operator {
+  background: #31446d;
+}
+
+.btn.function {
+  background: #394768;
+  color: var(--muted);
+}
+
+.btn.equal {
+  grid-row: span 2;
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn.zero {
+  grid-column: span 2;
+}

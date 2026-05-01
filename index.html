@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="calculator">
+    <div class="display" id="display">0</div>
+    <div class="buttons">
+      <button class="btn function" data-action="clear">C</button>
+      <button class="btn function" data-action="delete">DEL</button>
+      <button class="btn operator" data-value="/">÷</button>
+      <button class="btn operator" data-value="*">×</button>
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn operator" data-value="-">−</button>
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn operator" data-value="+">+</button>
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn equal" data-action="equals">=</button>
+      <button class="btn zero" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+    </div>
+
+    <section class="interest-panel">
+      <h2>Interest Calculator</h2>
+      <div class="interest-grid">
+        <label>
+          Principal
+          <input id="principal" type="number" min="0" step="any" placeholder="Amount" />
+        </label>
+        <label>
+          Rate (%)
+          <input id="rate" type="number" min="0" step="any" placeholder="Annual rate" />
+        </label>
+        <label>
+          Time (years)
+          <input id="time" type="number" min="0" step="any" placeholder="Years" />
+        </label>
+        <label>
+          Compound frequency
+          <input id="frequency" type="number" min="1" step="1" value="1" placeholder="Times per year" />
+        </label>
+        <div class="interest-actions">
+          <button class="btn function" id="compute-simple" type="button">Simple Interest</button>
+          <button class="btn function" id="compute-compound" type="button">Compound Interest</button>
+        </div>
+        <div class="interest-result" id="interest-result">Result: Enter values</div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
